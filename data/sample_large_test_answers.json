@@ -1,0 +1,1202 @@
+[
+  {
+    "paper_id": "VGdC1RRG",
+    "author_id": "J0rKvoTV",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "B54l3Ubr",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "Shs6w5mG",
+    "author_id": "Mbsn15tu",
+    "author_name": "xiang_gao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "BkdZvMu5",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "Z9mwY76y",
+    "author_id": "b1dvYp62",
+    "author_name": "yi_ding",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "c4RE49Ka",
+    "author_id": "YXCE7BVP",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "KHfKgHbv",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "EB9EkzQ7",
+    "author_id": "45L3uGVz",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "RjvW9TRs",
+    "author_id": "Mbsn15tu",
+    "author_name": "xiang_gao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "uUGAvkNq",
+    "author_id": "a3OirYSK",
+    "author_name": "pengcheng_zhu",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "uiuXEuHK",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "0jkZH0fr",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "COnwVf7X",
+    "author_id": "Mbsn15tu",
+    "author_name": "xiang_gao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "3oyXUiOY",
+    "author_id": "MfxrpZYL",
+    "author_name": "li_chen",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "1B2VMTHB",
+    "author_id": "lmqVsnJN",
+    "author_name": "yi_ding",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "aGnWgynw",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "Ue44PIcu",
+    "author_id": "AInjiHfQ",
+    "author_name": "ping_sun",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "DBiWdUEm",
+    "author_id": "EXP5oW2I",
+    "author_name": "xiaowen_li",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "ruJDQMgH",
+    "author_id": "Mbsn15tu",
+    "author_name": "xiang_gao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "pBzdObpp",
+    "author_id": "Hl3hqiRy",
+    "author_name": "bin_yu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "iQqFucSW",
+    "author_id": "m8kZZmKj",
+    "author_name": "bin_yu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "kcW4OuZT",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "8wMxoLou",
+    "author_id": "KQdoZHqE",
+    "author_name": "ping_sun",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "YYboZrbI",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "9MIiFei6",
+    "author_id": "b1dvYp62",
+    "author_name": "yi_ding",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "DqqUO27g",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "6gBbwimd",
+    "author_id": "MfxrpZYL",
+    "author_name": "li_chen",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "fdrxjodt",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "xf2FlCf9",
+    "author_id": "m8kZZmKj",
+    "author_name": "bin_yu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "q5NUaxRP",
+    "author_id": "Mbsn15tu",
+    "author_name": "xiang_gao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "iWI6idil",
+    "author_id": "Erdf57tV",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "8NqXTCsn",
+    "author_id": "ufqCFQxO",
+    "author_name": "shaoping_nie",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "StHAsvNe",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "NqGxoFmq",
+    "author_id": "nw0rc2Rr",
+    "author_name": "qin_zhang",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "tDWmyfXO",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "RLaD4fc2",
+    "author_id": "4rDXulER",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "GKNyzp64",
+    "author_id": "lgeVDC4r",
+    "author_name": "honghai_liu",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "jRTEGxWa",
+    "author_id": "Mbsn15tu",
+    "author_name": "xiang_gao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "0vUTlCzN",
+    "author_id": "WmzlBeWK",
+    "author_name": "takashi_nakamura",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "itzRXqql",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "Ofo2R6M0",
+    "author_id": "tL8FjjmB",
+    "author_name": "qin_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "0hZew3PM",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "pB2b5fyj",
+    "author_id": "vbZl3gMS",
+    "author_name": "ping_sun",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "MKYMNp7i",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "blx1kP7D",
+    "author_id": "JL9OlR94",
+    "author_name": "jianhua_qin",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "8UArnvWV",
+    "author_id": "MfxrpZYL",
+    "author_name": "li_chen",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "SZGj3135",
+    "author_id": "K5VwTPGL",
+    "author_name": "li_chen",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "ep1w7RMv",
+    "author_id": "45L3uGVz",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "PaapbnSU",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "Cr3vwn5M",
+    "author_id": "8QRAj3mQ",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "i1TD6Ojb",
+    "author_id": "Y1mxNF1b",
+    "author_name": "yi_ding",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "hlMBIKxe",
+    "author_id": "Hl3hqiRy",
+    "author_name": "bin_yu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "1OytK9zg",
+    "author_id": "Hl3hqiRy",
+    "author_name": "bin_yu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "QYPu51N7",
+    "author_id": "ERA1PBsl",
+    "author_name": "yi_ding",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "FKTVjrYh",
+    "author_id": "ibGKm4wb",
+    "author_name": "qin_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "xn8ZxSDd",
+    "author_id": "WDZAJakn",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "Tu2hocub",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "XwnumN4Q",
+    "author_id": "gkTnmCwh",
+    "author_name": "liang_gao",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "3luxZZig",
+    "author_id": "WDZAJakn",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "KWmrQmDA",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "BFplGvtV",
+    "author_id": "6hCPXnzF",
+    "author_name": "xuejun_zhu",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "xm7hK9Ma",
+    "author_id": "boEi5u6T",
+    "author_name": "atsushi_kubo",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "gNbetBqN",
+    "author_id": "Mbsn15tu",
+    "author_name": "xiang_gao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "g9IWKlJF",
+    "author_id": "tL8FjjmB",
+    "author_name": "qin_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "CezfHRpH",
+    "author_id": "SRGV4IYO",
+    "author_name": "qin_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "pMwcN3zn",
+    "author_id": "IdTr3mjj",
+    "author_name": "li_chen",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "rLNb24K5",
+    "author_id": "JX6A4RQ8",
+    "author_name": "ping_sun",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "Fynltvh2",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "GcUF4Gnm",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "0nFJvn4X",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "LJsg9W3p",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "F3bhLPk8",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "juddM0aw",
+    "author_id": "hHjpTSmo",
+    "author_name": "yi_ding",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "0Tm32j9G",
+    "author_id": "b1dvYp62",
+    "author_name": "yi_ding",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "tiB1wLgN",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "LO9YiQGo",
+    "author_id": "kxQSd9ME",
+    "author_name": "ye_wang",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "3fqLDguS",
+    "author_id": "tL8FjjmB",
+    "author_name": "qin_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "ITbwyx6Y",
+    "author_id": "8QxEIVrU",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "m0BMwCn5",
+    "author_id": "gJq4Jr44",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "FxKVZ1DN",
+    "author_id": "hLTWF54h",
+    "author_name": "ye_wang",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "3LTMycMF",
+    "author_id": "b1dvYp62",
+    "author_name": "yi_ding",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "PHQRyHVW",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "GsjWseQZ",
+    "author_id": "D3Z6D6d9",
+    "author_name": "li_chen",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "qVjSh7HY",
+    "author_id": "7TwzcYoH",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "2sxjleqJ",
+    "author_id": "Af2Yx2Se",
+    "author_name": "hyung-jin_kim",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "Ju5OmYb7",
+    "author_id": "J0rKvoTV",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "9Rfq12sR",
+    "author_id": "AInjiHfQ",
+    "author_name": "ping_sun",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "8UlMrECd",
+    "author_id": "4rDXulER",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "tN9UJmnx",
+    "author_id": "J0rKvoTV",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "W4x4u58s",
+    "author_id": "Hl3hqiRy",
+    "author_name": "bin_yu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "3zTjCmrA",
+    "author_id": "edjuLNAH",
+    "author_name": "ying_wu",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "wdPFhwkv",
+    "author_id": "AInjiHfQ",
+    "author_name": "ping_sun",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "czpg00TN",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "4nVIiHqe",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "ob6uVmh3",
+    "author_id": "a6MNv4tj",
+    "author_name": "qin_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "vqKdzP9a",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "djgIixFM",
+    "author_id": "iz7dOm5R",
+    "author_name": "qin_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "KnLjIQNf",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "rg7PAKu5",
+    "author_id": "Y1mxNF1b",
+    "author_name": "yi_ding",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "GQD7eq1r",
+    "author_id": "lfZCgAnM",
+    "author_name": "li_chen",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "N7vvfn0v",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "0TRRT1Eo",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "o2uREn1x",
+    "author_id": "AInjiHfQ",
+    "author_name": "ping_sun",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "pbqZ50rG",
+    "author_id": "YXCE7BVP",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "NpXuiRDp",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "aQT7QRdO",
+    "author_id": "MfxrpZYL",
+    "author_name": "li_chen",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "6fU3ct2z",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "hYhKxCqA",
+    "author_id": "J0rKvoTV",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "4qFzEMK9",
+    "author_id": "K5VwTPGL",
+    "author_name": "li_chen",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "1kLDd0ZW",
+    "author_id": "AInjiHfQ",
+    "author_name": "ping_sun",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "E30iPZeh",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "ZVoqqmBJ",
+    "author_id": "vbZl3gMS",
+    "author_name": "ping_sun",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "3Tq5pLf8",
+    "author_id": "vbZl3gMS",
+    "author_name": "ping_sun",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "lzZI0fL9",
+    "author_id": "EwN4NjcR",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "C8F1VBE6",
+    "author_id": "m8kZZmKj",
+    "author_name": "bin_yu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "ThVjEyUw",
+    "author_id": "EwN4NjcR",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "Uo4uc5Lw",
+    "author_id": "kApIzWbi",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "naKwUjFn",
+    "author_id": "ibGKm4wb",
+    "author_name": "qin_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "G6EXStFT",
+    "author_id": "tL8FjjmB",
+    "author_name": "qin_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "VPH91cyt",
+    "author_id": "gJq4Jr44",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "j9FSYZzg",
+    "author_id": "0p5W1RB5",
+    "author_name": "ping_sun",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "CmIovqwc",
+    "author_id": "EwN4NjcR",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "hFJpc6vi",
+    "author_id": "4rDXulER",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "i4wZXal7",
+    "author_id": "J0rKvoTV",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "WeIEHsR9",
+    "author_id": "47VD7Xin",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "MhjskZK4",
+    "author_id": "ibGKm4wb",
+    "author_name": "qin_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "5TyQ8YpT",
+    "author_id": "tL8FjjmB",
+    "author_name": "qin_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "JV3q6zxC",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "Ymq14cTP",
+    "author_id": "Mbsn15tu",
+    "author_name": "xiang_gao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "uyNhk8zw",
+    "author_id": "FQKGBjMk",
+    "author_name": "li_chen",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "0bhBcus5",
+    "author_id": "J0rKvoTV",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "Tmntrtud",
+    "author_id": "a6MNv4tj",
+    "author_name": "qin_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "yJPDMIAP",
+    "author_id": "gJq4Jr44",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "rOUM9evz",
+    "author_id": "b1dvYp62",
+    "author_name": "yi_ding",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "bTE4hGPN",
+    "author_id": "NKT1h7c7",
+    "author_name": "rui_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "FNrkQ3qV",
+    "author_id": "MwLNNK7g",
+    "author_name": "rui_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "GzuW4iqB",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "Lh7VKgy1",
+    "author_id": "p6htrZDK",
+    "author_name": "yi_ding",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "6RtemNAf",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "8dRSniqB",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "P3sh7WCn",
+    "author_id": "MfxrpZYL",
+    "author_name": "li_chen",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "IRaV3T8K",
+    "author_id": "F4rGBwlA",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "lc86s2ne",
+    "author_id": "hKQoBQwm",
+    "author_name": "xiang_gao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "tTdk7lIr",
+    "author_id": "b1dvYp62",
+    "author_name": "yi_ding",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "J4D5tY38",
+    "author_id": "eVlMgRuB",
+    "author_name": "bin_yu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "5rYEnp7X",
+    "author_id": "AInjiHfQ",
+    "author_name": "ping_sun",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "fByLPTXm",
+    "author_id": "evvXmuLv",
+    "author_name": "yi_jin",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "wToscRbg",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "Lqi3ZOeK",
+    "author_id": "xb3cc3dM",
+    "author_name": "li_chen",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "6GrYR3cp",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "nIfHEl6b",
+    "author_id": "b1dvYp62",
+    "author_name": "yi_ding",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "UGALo9Pa",
+    "author_id": "fE20Vb4e",
+    "author_name": "ping_sun",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "Ajfz3XNl",
+    "author_id": "kWBwsM3Y",
+    "author_name": "rui_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "nLkS4ceW",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "Pmm0GGWX",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "eUR08bXU",
+    "author_id": "WoAXJBxe",
+    "author_name": "xiu-li_wang",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "O831VzbN",
+    "author_id": "tL8FjjmB",
+    "author_name": "qin_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "rW9WNlkW",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "Eyiua3LR",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "2u2SL9DB",
+    "author_id": "SP84Juzu",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "mI1OSdyq",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "vA0IyGiN",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "bpvhk07z",
+    "author_id": "AInjiHfQ",
+    "author_name": "ping_sun",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "oOPxE7Jd",
+    "author_id": "Mbsn15tu",
+    "author_name": "xiang_gao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "Roi2nPAX",
+    "author_id": "Hl3hqiRy",
+    "author_name": "bin_yu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "CfZgVPk7",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "spqmbEGf",
+    "author_id": "OkR5kSDs",
+    "author_name": "rui_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "1T4v3GNj",
+    "author_id": "Y1mxNF1b",
+    "author_name": "yi_ding",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "09mG0xmZ",
+    "author_id": "NKT1h7c7",
+    "author_name": "rui_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "USeVOZrO",
+    "author_id": "4rDXulER",
+    "author_name": "ying_wu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "AeyzdAP5",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "IFY7sZjA",
+    "author_id": "IBZ6Irgo",
+    "author_name": "xiaolin_li",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "ogTdfPvx",
+    "author_id": "HUsw7HYl",
+    "author_name": "rui_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "tncyvcXA",
+    "author_id": "tQCEPtSc",
+    "author_name": "xiang_gao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "f0hBBoxI",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "zc37spA2",
+    "author_id": "kWBwsM3Y",
+    "author_name": "rui_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "zOcPhnuC",
+    "author_id": "Mbsn15tu",
+    "author_name": "xiang_gao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "x4VHuPF8",
+    "author_id": "Hl3hqiRy",
+    "author_name": "bin_yu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "rKMM97rN",
+    "author_id": "Y1mxNF1b",
+    "author_name": "yi_ding",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "AM2goPrz",
+    "author_id": "b1dvYp62",
+    "author_name": "yi_ding",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "SXuODO6e",
+    "author_id": "HVHQA8hn",
+    "author_name": "qin_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "JUd38iDO",
+    "author_id": "fb7JrK9v",
+    "author_name": "jingbo_zhao",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "pxas7FPA",
+    "author_id": "Pp3giqx3",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "qpxnJb40",
+    "author_id": "aMI84O20",
+    "author_name": "bin_yu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "u11LMOsU",
+    "author_id": "b1dvYp62",
+    "author_name": "yi_ding",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "KnT5rsfX",
+    "author_id": "ERA1PBsl",
+    "author_name": "yi_ding",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "aksChTR2",
+    "author_id": "6pMa41Bd",
+    "author_name": "akihiro_matsumoto",
+    "is_in_train_author": false
+  },
+  {
+    "paper_id": "IUCWaFQf",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "XDJELjTc",
+    "author_id": "hKQoBQwm",
+    "author_name": "xiang_gao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "UD71pyXT",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "tFlQyIih",
+    "author_id": "KQdoZHqE",
+    "author_name": "ping_sun",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "F3nljiVX",
+    "author_id": "fOMAxk5B",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "UBzQhXg4",
+    "author_id": "HoH18DsE",
+    "author_name": "bin_yu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "lSGKEFfE",
+    "author_id": "MfxrpZYL",
+    "author_name": "li_chen",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "IFkjNPVk",
+    "author_id": "ibGKm4wb",
+    "author_name": "qin_zhang",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "br7JUVHY",
+    "author_id": "Dva1824N",
+    "author_name": "yong_cao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "N7JJN2Gh",
+    "author_id": "phfjrsxB",
+    "author_name": "yong_shi",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "6AxVjwRo",
+    "author_id": "Mbsn15tu",
+    "author_name": "xiang_gao",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "LBiJfP34",
+    "author_id": "ry2PJwhy",
+    "author_name": "bin_yu",
+    "is_in_train_author": true
+  },
+  {
+    "paper_id": "WDgEoylv",
+    "author_id": "h1hJ6b35",
+    "author_name": "jia_zhou",
+    "is_in_train_author": false
+  }
+]

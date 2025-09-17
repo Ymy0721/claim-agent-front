@@ -1,0 +1,25 @@
+{
+  "name": "whoiswho-frontend-showcase",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "echarts": "^6.0.0",
+    "vue": "^3.4.0",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@types/echarts": "^4.9.22",
+    "@types/node": "^24.5.1",
+    "@types/vue-router": "^2.0.0",
+    "@vitejs/plugin-vue": "^5.0.0",
+    "typescript": "^5.2.2",
+    "vite": "^6.0.0",
+    "vue-tsc": "^3.0.7"
+  }
+}

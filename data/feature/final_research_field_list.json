@@ -1,0 +1,502 @@
+[
+  {
+    "id": "ibGKm4wb",
+    "name_list": "Qin Zhang",
+    "research_field_list": "Distributed and Grid Computing Systems;Control Systems and Robotics;Computer Vision and Remote Sensing Applications"
+  },
+  {
+    "id": "tL8FjjmB",
+    "name_list": "Qin Zhang",
+    "research_field_list": "Agricultural Engineering;Horticultural Science;Postharvest Technology"
+  },
+  {
+    "id": "iz7dOm5R",
+    "name_list": "Qin Zhang",
+    "research_field_list": "Mineral Processing Engineering;Environmental Engineering;Metallurgical Engineering"
+  },
+  {
+    "id": "8M4Qciu2",
+    "name_list": "Qin Zhang",
+    "research_field_list": "Marine Biology;Genomics;Genetics"
+  },
+  {
+    "id": "a6MNv4tj",
+    "name_list": "Qin Zhang",
+    "research_field_list": "Distributed Systems;Algorithm Design and Analysis;Communication-Efficient Systems"
+  },
+  {
+    "id": "HVHQA8hn",
+    "name_list": "Qin Zhang",
+    "research_field_list": "Analytical Geochemistry;Environmental Geochemistry"
+  },
+  {
+    "id": "6OJh6rdZ",
+    "name_list": "Qin Zhang",
+    "research_field_list": "Computer Vision;Multimedia Analysis;Human-Computer Interaction"
+  },
+  {
+    "id": "SRGV4IYO",
+    "name_list": "Qin Zhang",
+    "research_field_list": "Mineral Processing;Materials Science;Chemical Engineering"
+  },
+  {
+    "id": "95zu5jlU",
+    "name_list": "Qin Zhang",
+    "research_field_list": "Clinical Psychology;Cognitive Neuroscience;Mental Health Sciences"
+  },
+  {
+    "id": "eP61zKYT",
+    "name_list": "Qin Zhang",
+    "research_field_list": "Neurology;Neuroimmunology;Clinical Medicine;Molecular Biology"
+  },
+  {
+    "id": "RYYtnVso",
+    "name_list": "Ping Sun",
+    "research_field_list": "Nonlinear Dynamics;Optics;Condensed Matter Physics"
+  },
+  {
+    "id": "KQdoZHqE",
+    "name_list": "Ping Sun",
+    "research_field_list": "Engineering Geology;Geotechnical Engineering;Geomechanics;Seismic Hazard Analysis"
+  },
+  {
+    "id": "ZLMKvreD",
+    "name_list": "Ping Sun",
+    "research_field_list": "Oncology;Clinical Pharmacology;Cancer Biology"
+  },
+  {
+    "id": "AInjiHfQ",
+    "name_list": "Ping Sun",
+    "research_field_list": "Oncology;Epidemiology;Cancer Biology"
+  },
+  {
+    "id": "vbZl3gMS",
+    "name_list": "Ping Sun",
+    "research_field_list": "Zoology;Conservation Biology;Environmental Science;Marine Biology"
+  },
+  {
+    "id": "fE20Vb4e",
+    "name_list": "Ping Sun",
+    "research_field_list": "Public Health;Preventive Medicine;Behavioral Science;Developmental Psychology"
+  },
+  {
+    "id": "kl0mQa3D",
+    "name_list": "Ping Sun",
+    "research_field_list": "Optical Engineering;Applied Optics;Photonics"
+  },
+  {
+    "id": "JX6A4RQ8",
+    "name_list": "Ping Sun",
+    "research_field_list": "Food Science;Food Chemistry;Food Technology"
+  },
+  {
+    "id": "0p5W1RB5",
+    "name_list": "Ping Sun",
+    "research_field_list": "Public Administration;Public Policy;Health Policy"
+  },
+  {
+    "id": "3iroiEY1",
+    "name_list": "Ping Sun",
+    "research_field_list": "Marine Biology;Oceanography;Biogeochemistry"
+  },
+  {
+    "id": "7TwzcYoH",
+    "name_list": "Ying Wu",
+    "research_field_list": "Ecology;Agricultural Science;Environmental Science"
+  },
+  {
+    "id": "EwN4NjcR",
+    "name_list": "Ying Wu",
+    "research_field_list": "Oncology;Molecular Biology;Cell Biology"
+  },
+  {
+    "id": "0vKuC0TJ",
+    "name_list": "Ying Wu",
+    "research_field_list": "Materials Science;Electrochemistry;Analytical Chemistry"
+  },
+  {
+    "id": "WDZAJakn",
+    "name_list": "Ying Wu",
+    "research_field_list": "Animal Science;Agricultural Science;Animal Genetics and Breeding"
+  },
+  {
+    "id": "c23Yx0YZ",
+    "name_list": "Ying Wu",
+    "research_field_list": "Public Health;Epidemiology"
+  },
+  {
+    "id": "4rDXulER",
+    "name_list": "Ying Wu",
+    "research_field_list": "Medical Imaging;Obstetrics and Gynecology;Cardiology"
+  },
+  {
+    "id": "YXCE7BVP",
+    "name_list": "Ying Wu",
+    "research_field_list": "Traditional Chinese Medicine Pharmacology;Immunology;Molecular Pathophysiology"
+  },
+  {
+    "id": "PzexIdAh",
+    "name_list": "Ying Wu",
+    "research_field_list": "Analytical Chemistry;Environmental Science;Food Science"
+  },
+  {
+    "id": "8QxEIVrU",
+    "name_list": "Ying Wu",
+    "research_field_list": "Cardiovascular Disease;Pathology;Pharmacology"
+  },
+  {
+    "id": "J0rKvoTV",
+    "name_list": "Ying Wu",
+    "research_field_list": "Signal Processing;Electrical Engineering"
+  },
+  {
+    "id": "S1gjyC4T",
+    "name_list": "Yong Shi",
+    "research_field_list": "Mechanical Engineering;Control Systems Engineering;Manufacturing Engineering;Robotics & Automation"
+  },
+  {
+    "id": "8QRAj3mQ",
+    "name_list": "Yong Shi",
+    "research_field_list": "Organic Chemistry;Chemical Synthesis;Natural Products Chemistry"
+  },
+  {
+    "id": "s3JC22xv",
+    "name_list": "Yong Shi",
+    "research_field_list": "Education Economics;Education Policy;Higher Education"
+  },
+  {
+    "id": "krvEiDup",
+    "name_list": "Yong Shi",
+    "research_field_list": "Materials Science;Nanotechnology;Electrical Engineering"
+  },
+  {
+    "id": "wJUNsNKd",
+    "name_list": "Yong Shi",
+    "research_field_list": "Oncology;Thoracic Surgery;Critical Care Medicine;Neurosurgery"
+  },
+  {
+    "id": "F4rGBwlA",
+    "name_list": "Yong Shi",
+    "research_field_list": "Fluid Mechanics;Computational Fluid Dynamics;Multiscale Transport Phenomena"
+  },
+  {
+    "id": "CeKy3NHY",
+    "name_list": "Yong Shi",
+    "research_field_list": "Materials Science;Mechanical Engineering;Naval Engineering"
+  },
+  {
+    "id": "phfjrsxB",
+    "name_list": "Yong Shi",
+    "research_field_list": "Machine Learning;Data Mining;Operations Research;Decision Analysis"
+  },
+  {
+    "id": "47VD7Xin",
+    "name_list": "Yong Shi",
+    "research_field_list": "Extragalactic Astrophysics;Galaxy Formation and Evolution;Observational Astrophysics"
+  },
+  {
+    "id": "vej4yMaC",
+    "name_list": "Yong Shi",
+    "research_field_list": "Environmental Engineering;Hydraulic Engineering;Water Resources Management;Environmental Science"
+  },
+  {
+    "id": "Y1mxNF1b",
+    "name_list": "Yi Ding",
+    "research_field_list": "Materials Science;Electrochemical Energy Storage;Energy Materials Science"
+  },
+  {
+    "id": "p6htrZDK",
+    "name_list": "Yi Ding",
+    "research_field_list": "Educational Psychology;Developmental Psychology"
+  },
+  {
+    "id": "OUKlTaks",
+    "name_list": "Yi Ding",
+    "research_field_list": "Materials Science;Inorganic Chemistry;Nanomaterials Science"
+  },
+  {
+    "id": "lmqVsnJN",
+    "name_list": "Yi Ding",
+    "research_field_list": "Materials Science;Nuclear Engineering;Ceramic Materials"
+  },
+  {
+    "id": "hHjpTSmo",
+    "name_list": "Yi Ding",
+    "research_field_list": "Analytical Chemistry;Pharmacology;Pharmaceutical Sciences;Natural Products Chemistry"
+  },
+  {
+    "id": "kItJdmbo",
+    "name_list": "Yi Ding",
+    "research_field_list": "Molecular Biology;Oncology;Cell Biology"
+  },
+  {
+    "id": "7cA1xGmA",
+    "name_list": "Yi Ding",
+    "research_field_list": "Environmental Engineering;Chemical Engineering;Genetics & Genomics;Marine Biology"
+  },
+  {
+    "id": "ERA1PBsl",
+    "name_list": "Yi Ding",
+    "research_field_list": "Structural Biology;Biochemistry;Molecular Biology"
+  },
+  {
+    "id": "b1dvYp62",
+    "name_list": "Yi Ding",
+    "research_field_list": "Materials Science;Electrochemistry;Energy Technology"
+  },
+  {
+    "id": "fOMAxk5B",
+    "name_list": "Yong Cao",
+    "research_field_list": "Immunology;Molecular Biology;Respiratory Medicine;Gene Therapy"
+  },
+  {
+    "id": "45L3uGVz",
+    "name_list": "Yong Cao",
+    "research_field_list": "Building Science and Technology;Energy Systems in Built Environment;Indoor Environmental Quality and Sustainability"
+  },
+  {
+    "id": "Erdf57tV",
+    "name_list": "Yong Cao",
+    "research_field_list": "Condensed Matter Physics & Materials Science;Superconductivity"
+  },
+  {
+    "id": "azofM3y5",
+    "name_list": "Yong Cao",
+    "research_field_list": "Materials Science;Polymer Chemistry;Electronics Engineering"
+  },
+  {
+    "id": "Pp3giqx3",
+    "name_list": "Yong Cao",
+    "research_field_list": "Innovation Management;Technology Management;Management Science"
+  },
+  {
+    "id": "rEmAOsQW",
+    "name_list": "Yi Ding",
+    "research_field_list": "Orthopaedic Oncology;Orthopaedic Surgery;Oncology"
+  },
+  {
+    "id": "HUsw7HYl",
+    "name_list": "Rui Zhang",
+    "research_field_list": "Materials Science;Chemical Engineering;Electrochemical Engineering"
+  },
+  {
+    "id": "SvjDqzwI",
+    "name_list": "Rui Zhang",
+    "research_field_list": "Systems Engineering;Operations Research;Military Technology"
+  },
+  {
+    "id": "UT8SIrn7",
+    "name_list": "Rui Zhang",
+    "research_field_list": "Molecular Biology;Clinical Diagnostics"
+  },
+  {
+    "id": "zhjiRqHm",
+    "name_list": "Rui Zhang",
+    "research_field_list": "Analytical Chemistry;Pharmacology;Pharmaceutical Sciences"
+  },
+  {
+    "id": "kWBwsM3Y",
+    "name_list": "Rui Zhang",
+    "research_field_list": "Materials Science;Nanotechnology;Sensor Technology"
+  },
+  {
+    "id": "HOoZKdlb",
+    "name_list": "Rui Zhang",
+    "research_field_list": "Materials Science;Condensed Matter Physics;Applied Physics"
+  },
+  {
+    "id": "7tbMUudI",
+    "name_list": "Rui Zhang",
+    "research_field_list": "Obstetrics and Gynecology;Reproductive Medicine;Clinical Immunology"
+  },
+  {
+    "id": "OkR5kSDs",
+    "name_list": "Rui Zhang",
+    "research_field_list": "Food Science and Technology;Agricultural Engineering"
+  },
+  {
+    "id": "NKT1h7c7",
+    "name_list": "Rui Zhang",
+    "research_field_list": "Traditional Chinese Medicine;Pharmacology;Integrative Medicine"
+  },
+  {
+    "id": "MwLNNK7g",
+    "name_list": "Rui Zhang",
+    "research_field_list": "Organic Chemistry;Organic Synthesis"
+  },
+  {
+    "id": "HoH18DsE",
+    "name_list": "Bin Yu",
+    "research_field_list": "Virology;Molecular Biology;Veterinary Medicine"
+  },
+  {
+    "id": "ry2PJwhy",
+    "name_list": "Bin Yu",
+    "research_field_list": "Civil Engineering;Environmental Engineering;Materials Science"
+  },
+  {
+    "id": "eVlMgRuB",
+    "name_list": "Bin Yu",
+    "research_field_list": "Pharmacology;Traditional Chinese Medicine;Neuroscience"
+  },
+  {
+    "id": "m8kZZmKj",
+    "name_list": "Bin Yu",
+    "research_field_list": "Geohazard Engineering;Environmental Geoscience;Geomorphology"
+  },
+  {
+    "id": "BpjACLrp",
+    "name_list": "Bin Yu",
+    "research_field_list": "Electronics Engineering;Semiconductor Devices"
+  },
+  {
+    "id": "aMI84O20",
+    "name_list": "Bin Yu",
+    "research_field_list": "Systems Engineering;Operations Research;Defense Systems"
+  },
+  {
+    "id": "etXaz5NG",
+    "name_list": "Bin Yu",
+    "research_field_list": "Materials Science;Textile Engineering;Polymer Science"
+  },
+  {
+    "id": "FoUuS1JP",
+    "name_list": "Bin Yu",
+    "research_field_list": "Materials Science;Fluid Mechanics;Measurement Science and Instrumentation"
+  },
+  {
+    "id": "l79O29BV",
+    "name_list": "Bin Yu",
+    "research_field_list": "Multimedia Systems;Human-Computer Interaction;Computer Networks"
+  },
+  {
+    "id": "Hl3hqiRy",
+    "name_list": "Bin Yu",
+    "research_field_list": "Semiconductor Device Technology;Materials Science;Electronics Engineering"
+  },
+  {
+    "id": "K5VwTPGL",
+    "name_list": "Li Chen",
+    "research_field_list": "Materials Science;Surface Engineering;Chemical Engineering;Electrochemistry"
+  },
+  {
+    "id": "FQKGBjMk",
+    "name_list": "Li Chen",
+    "research_field_list": "Orthopedics;Biomechanics;Sports Medicine"
+  },
+  {
+    "id": "9lSkDXkm",
+    "name_list": "Li Chen",
+    "research_field_list": "Immunology;Microbiology;Infectious Diseases"
+  },
+  {
+    "id": "D3Z6D6d9",
+    "name_list": "Li Chen",
+    "research_field_list": "Materials Science;Polymer Chemistry"
+  },
+  {
+    "id": "H4P4bNXG",
+    "name_list": "Li Chen",
+    "research_field_list": "Biomedical Engineering;Medical Imaging;Medical Image Analysis"
+  },
+  {
+    "id": "IdTr3mjj",
+    "name_list": "Li Chen",
+    "research_field_list": "Optical Engineering;Materials Science;STEM Education"
+  },
+  {
+    "id": "xb3cc3dM",
+    "name_list": "Li Chen",
+    "research_field_list": "Plant Genetics;Agricultural Biotechnology;Crop Science"
+  },
+  {
+    "id": "lfZCgAnM",
+    "name_list": "Li Chen",
+    "research_field_list": "Environmental Science;Environmental Policy;Ecology"
+  },
+  {
+    "id": "MfxrpZYL",
+    "name_list": "Li Chen",
+    "research_field_list": "Control Systems;Robotics;Aerospace Engineering"
+  },
+  {
+    "id": "JtMPyon1",
+    "name_list": "Li Chen",
+    "research_field_list": "Materials Science;Biomedical Engineering;Materials Chemistry"
+  },
+  {
+    "id": "6R8KMC2l",
+    "name_list": "Xiang Gao",
+    "research_field_list": "Mechanical Engineering;Manufacturing Engineering"
+  },
+  {
+    "id": "L4fcd5rI",
+    "name_list": "Xiang Gao",
+    "research_field_list": "Food Science and Technology;Food Processing Technology;Fermentation Technology"
+  },
+  {
+    "id": "FXVENMDH",
+    "name_list": "Xiang Gao",
+    "research_field_list": "Cell Biology;Molecular Biology;Biophysics;Biomedical Engineering"
+  },
+  {
+    "id": "hKQoBQwm",
+    "name_list": "Xiang Gao",
+    "research_field_list": "Semiconductor Devices;Electronics Engineering;Materials Science"
+  },
+  {
+    "id": "CMZ92CAe",
+    "name_list": "Xiang Gao",
+    "research_field_list": "Oncology;Molecular Biology;Cancer Biology"
+  },
+  {
+    "id": "gVQw0vpB",
+    "name_list": "Xiang Gao",
+    "research_field_list": "Traditional Chinese Medicine;Orthopedics & Musculoskeletal Disorders;Clinical Neurosciences"
+  },
+  {
+    "id": "9St6U0md",
+    "name_list": "Xiang Gao",
+    "research_field_list": "Aerospace Engineering;Control Systems Engineering;Guidance, Navigation, and Control Systems;Systems Engineering"
+  },
+  {
+    "id": "xoV5ztMS",
+    "name_list": "Xiang Gao",
+    "research_field_list": "Veterinary Epidemiology;Environmental Science;Public Health"
+  },
+  {
+    "id": "Mbsn15tu",
+    "name_list": "Xiang Gao",
+    "research_field_list": "Materials Science;Environmental Engineering;Catalysis;Chemical Engineering;Power Systems Engineering"
+  },
+  {
+    "id": "tQCEPtSc",
+    "name_list": "Xiang Gao",
+    "research_field_list": "Environmental Science;Urban Studies;Geography"
+  },
+  {
+    "id": "Dva1824N",
+    "name_list": "Yong Cao",
+    "research_field_list": "Catalysis;Materials Science;Chemical Engineering"
+  },
+  {
+    "id": "kApIzWbi",
+    "name_list": "Yong Cao",
+    "research_field_list": "Materials Science;Semiconductor Technology;Thin Film Technology"
+  },
+  {
+    "id": "SP84Juzu",
+    "name_list": "Yong Cao",
+    "research_field_list": "Food Science;Biotechnology;Pharmacognosy"
+  },
+  {
+    "id": "WFgtx7ZT",
+    "name_list": "Yong Cao",
+    "research_field_list": "Control Systems Engineering;Electrical Engineering"
+  },
+  {
+    "id": "gJq4Jr44",
+    "name_list": "Yong Cao",
+    "research_field_list": "Respiratory Medicine;Immunology;Molecular Biology;Gene Therapy"
+  }
+]
